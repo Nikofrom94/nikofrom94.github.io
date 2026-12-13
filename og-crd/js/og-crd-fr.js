@@ -151,7 +151,7 @@ const characteristicList = [
 	{ dt: "Stat", label:"Stat", ref: ["CCR 11", "CCR 287&ndash;288", "CCR 291", "CGMG 49"], dd: ["Vos statistiques ou \"stats.\" sont Puissance, Célérité, et Intellect. Chacune de ces trois stats ont deux composantes : Réserve et Avantage.", ["<strong>Puissance:</strong> Utilisez cette stat pour les <a href='#define-tast'>tâches</a> physiques qui nécessitent de la force, ou de l'endurance.", "<strong>Célérité:</strong> Utilisez cette stat pour les <a href='#define-tast'>tâches</a> physiques qui nécessitent de l'agilité de la flexibilité ou des reflexes rapides.", "<strong>Intellect:</strong> Utilisez cette stat pour les <a href='#define-tast'>tâches</a>  mentales qui nécessitent de la force de volonté, de la mémoire ou des pouvoirs mentaux.", "<strong>Réserve:</strong> Votre Puissance, Célérité et Intellect ont chacune une Réserve de points. Dépensez des points de Réserve pour utiliser de l'<a href='#define-effort'>Effort</a> ou activer des capacités.", "<strong>Avantage:</strong> Retirer votre avantage du coût des points de Réserve à dépenser pour une tâche&mdash;par exemple, si vous dépenser 1 point d'Intellect poru activer <a class='og-ability' href='#define-ability-blast'>Blast</a>, et dépensez 3 points d'Intellect pour appliquer un niveau d'<a href='#define-effort'>Effort</a>, le coût total est de 4 points d'Intellect. Si votre Avantage d'Intellect est de 1, le coût total pour la tâche est de 3 points d'Intellect."]], },
 	{ dt: "Skill", label:"Compétence", ref: ["CCR 12", "CCR 18&ndash;19", "CCR 287", "CCR 290", "CGMG 31", "CGMG 49"], dd: ["Les compétences représentent des connaissances que vous pouvez améliorer pour diminuer la <a href='#define-difficulty'>difficulté</a> de <a href='#define-task'>tâches</a> données.", ["<strong>Compétences de genre:</strong> Chaque <a href='#define-genre'>genre</a> a sa propre list de compétences, et encore plus de compétences sont possibles. Dans la plupart des campagnes, l'aisance dans un langage est une compétence.", "<strong>Compétences de Combat:</strong> Compétences associées à une <a href='#define-attack'>attaque</a> ou une <a href='#define-defend'>défense</a>. Les compétences de combat sont limités par rang.", "<strong>Limité par rang:</strong>  Vous devez être de <a href='#define-tier'>rang 2</a> pour devenir entraîné, et de <a href='#define-tier'>rang 4</a> pour devenir spécialisé dans une compétence limité par rang. Certaines capacités peuvent créer des exceptions&mdash;par exemple, <a class='og-ability' href='#define-ability-expert-combatant'>Combatant Expert</a>."], ], },
 	{ dt: "Asset", label:"Atout", ref: ["CCR 12", "CCR 287", "CCR 290"], dd: ["Un atout est quelque chose qui facilite une <a href='#define-difficulty'>difficulté</a> de manière significative&mdash;par exemple:", ["Des objets utiles ou adaptés à la situation&mdash;par exemple, un pied de biche pour essayer de forcer une porte", "Des situations avantageuses, un positionnement, des conditions, ou del'information", "<a href='#define-help'>de l'aide</a> d'un PJ, <a href='#define-followers'>un suivant</a>, ou un <a href='#define-interact'>PNJ allié</a>"], "<strong><em>Les atouts ne peuvent pas faciliter une tâche de plus de deux crans.</em></strong>"], },
-	{ dt: "Effort", label:"Effort", ref: ["CCR 12", "CCR 287&ndash;288", "CCR 291"], dd: ["You can pay 3 points from the appropriate stat Pool to apply one level of Effort on a task. Your Effort score is the maximum number of levels of Effort you can apply (up to a maximum of 6). You can apply Effort for each task or action, but be careful how quickly you exhaust your <a href='#define-stat'>stat</a> Pool points.", ["<strong>Ease:</strong> You can apply a level of Effort to ease the <a href='#define-difficulty'>difficulté</a> of a <a href='#define-task'>tâche</a>.", "<strong>Damage:</strong> Apply a level of Effort to increase the <a href='#define-damage'>damage</a> of an attack by 3 (or by 2 for <a href='#define-attack'>area attacks</a>)&mdash;if the attack succeeds.", "<strong>Ability Effects:</strong> Some <a href='#define-abilities'>abilities</a> allow you to apply Effort in unique ways&mdash;for example, increasing the maximum level of a foe you can affect by 1.", "<strong>Multiple Levels of Effort</strong>: Each additional level Effort costs 2 points, so the cost from Effort is 1 + 2 &times; levels of Effort used. You can assign each level of Effort's effects separately.", "<strong>Free Level of Effort:</strong> A free level of Effort doesn't cost Pool points, and allows you to exceed your Effort score. It doesn't allow you to exceed the maximum of six levels of Effort on a <a href='#define-task'>tâche</a>."], "<strong><em>Effort can't ease a task more than six steps.</em></strong>"], },
+	{ dt: "Effort", label:"Effort", ref: ["CCR 12", "CCR 287&ndash;288", "CCR 291"], dd: ["Vous pouvez payer 3 points de la Réserve appropriée pour appliquer un niveau d'Effort pour une tâche. Votre score d'Effort est le nombre maximum d'Effort que vous pouvez appliquer (jusqu'à un maximum de 6). Vous pouvez appliquer de l'Effrot pour chaque tâche ou action, mais faites attention à ne pas épuisre trop rapidement vos points de Réserve de <a href='#define-stat'>stat</a>.", ["<strong>Faciliter:</strong> Vous pouvez appliquer un niveau d'Effort pour faciliter une <a href='#define-difficulty'>difficulté</a> d'une <a href='#define-task'>tâche</a>.", "<strong>Dégâts:</strong> Appliquez un niveau d'Effort pour augmenter les <a href='#define-damage'>dégâts</a> d'une attaque de 3 (ou de 2 pour des <a href='#define-attack'>attaques de zone</a>)&mdash;si l'attaque est réussie.", "<strong>Effets d'une Aptitude:</strong> Certaines <a href='#define-abilities'>aptitudes</a> vous permettent d'appliquer de l'Effort de manière particulière&mdash;par exemple, augmenter le niveau maximum d'un adversaire que vous pouvez affecter de 1.", "<strong>Plusieurs Niveaux d'Effort</strong>: Chaqeu niveau supplémentaire après le premier vous coûte 2 points de Réserve, ainsi, le coût total de l'Effort est 1 + 2 &times; nombre de niveaux d'Effort utilisés. Vous pouvez assigner à chaque niveau d'effort un effet particulier.", "<strong>Niveau Gratuit d'Effort:</strong> Un niveau gratuit d'Effort ne coûte pas de points de Réserve, et vous permet de dépasser votre score d'Effort. Mais cela ne vous permet pas de dépasser la limite maximale de 6 niveaux d'EFfort pour une <a href='#define-task'>tâche</a>."], "<strong><em>L'Effort ne peut pas faciliter une tâche de plus de 6 crans.</em></strong>"], },
 	{ dt: "Wound",  label:"Blessure", ref: ["CCR 11&ndash;12", "CCR 299", "CGMG 25"], dd: ["Tout ce qui peut vous blesser vous inflige une blessure. Il y a trois façon d'enlever une blessure: <a href='#define-rallying'>second souffle</a>, <a href='#define-treatment'>soin</a>, et <a href='#define-récupération'>récupération</a>. Des capacités et des cyphers peuvent retirer des blessures ou réduire leur sévérité&mdash;par exemple en transformant une blessure majeure en blessure modérée."], },
 	{ dt: "Recovery", label:"Récupération", ref: ["CCR 11&ndash;12", "CCR 300"], dd: ["Les PJs commencent chaque jour avec quatre récupérations: une action, dix minutes, une heure, et dix heures. Vous pouvez utiliser vos récupérations dans n'importe quel ordren mais la récupération de dix heures signifie que vous vous arrêtez pour manger et dormir, et que vous commencez ensuite une nouvelle journée.", "Quand vous terminez une récupération, lancez un d6 et ajouter votre <a href='#define-tier'>rang</a>, et répartissez ensuite le résultat entre vos Réserves de <a href='#define-stat'>stat</a>."], sidebar: ["Certaines capacités vous donne des récupérations ou des points de récupération supplémentaires quand vous prenez une récupération&mdash;par exemple, <a class='og-ability' href='#define-ability-always-mighty'>Toujours Puissant</a>."], },
 	{ dt: "Currency", label:"Monnaie", ref: ["CCR 237"], dd: ["Five price categories represents an increasing factor of 10&mdash;for example, a moderately priced item is about ten times the cost of an inexpensive item. The setting's context matters&mdash;for example, a motorcycle's worth varies based on its novelty, viability as a transport, availability of gasoline, the availability of hover-bikes, and its status as a collector's item."], },
@@ -1042,7 +1042,7 @@ const abilityList = [
 	{ name: "Steady Hand", ref: ["CCR 200"], cost: 1, pool: "Intellect", label:"Main ferme", effects: ["En utilisant votre télékinésie pour vous stabiliser ou améliorer votre préhension, vous gagnez un niveau d'Effort gratuit à utiliser sur une tâche physique hors combat. Vous ne pouvez pas réutiliser cette capacité avant d'avoir pris une action de récupération. Facilitateur."], },
 	{ name: "Still As a Statue", ref: ["CCR 147"], cost: 5, pool: "Might", label:"Immobile comme une statue", effects: ["Vous vous figez sur place, enfouissant votre essence au plus profond de votre cœur de pierre. Pendant ce temps, vous perdez toute mobilité ainsi que la capacité d'effectuer des actions physiques. Vous ne pouvez pas sentir ce qui se passe autour de vous, et le temps ne semble pas s'écouler pour vous. Tant que vous utilisez cette capacité, toutes les blessures que vous subissez voient leur gravité réduite de deux degrés. Vous vous réveillez dans un état de veille et de mobilité normal 24 heures plus tard, effaçant trois blessures de n'importe quelle gravité. Si un·e allié·e vous secoue suffisamment fort (pour un coût minimum de 2 points de Vigueur de sa part), vous vous réveillez plus tôt, mais aucune blessure (si vous en avez) n'est effacée. Action pour initier."], },
 	{ name: "Stimulate", ref: ["CCR 199"], cost: 6, pool: "Intellect", label:"Stimuler", effects: ["Vos paroles encouragent une cible à portée immédiate qui peut vous comprendre. La prochaine action qu'elle entreprend est facilitée de trois degrés. (Pour cette tâche, la limite d'atouts est de trois au lieu de deux.) Action."], },
-	{ name: "Stone Bash", ref: ["CCR 146"], label:"Coup de pierre", effects: ["Votre attaque non armée de ce round inflige 2 dégâts supplémentaires si vous l'effectuez en tant que Dernière action."], },
+	{ name: "Stone Bash", ref: ["CCR 146"], label:"Coup de pierre", effects: ["Votre attaque sans arme de ce round inflige 2 dégâts supplémentaires si vous l'effectuez en tant que Dernière action."], },
 	{ name: "Stone Body", ref: ["CCR 146"], label:"Corps de pierre", effects: ["Votre corps est fait d'une substance dure comme la pierre ou le cristal. Travaillez avec votre MJ pour décider de votre forme exacte, bien qu'elle ait probablement l'apparence et la taille d'un humanoïde. Vous n'avez pas besoin de manger, boire ni respirer (mais vous avez besoin de repos et de sommeil).", "En tant qu'être minéral, vous pouvez subir deux blessures mineures de plus que la normale, vos jets de parade sont facilités, et vos attaques non armées infligent 2 dégâts supplémentaires.", "En raison de votre relative rigidité minérale, vous avez une incapacité pour les tâches d'esquive."], },
 	{ name: "Stoneknowing", ref: ["CCR 146"], cost: 1, pool: "Intellect", label:"Connaissance de la pierre", effects: ["Vous êtes entraîné·e à travailler toutes sortes de pierre.", "De plus, si vous touchez un objet ou une structure de cristal ou de pierre et vous concentrez, vous apprenez son niveau et peut-être quelques faits pertinents sur ses matériaux et sa structure. Par exemple, vous pourriez apprendre qu'un mur de briques est de niveau 3 et dissimule un espace caché derrière lui, ou qu'un rocher est de niveau 5 et contient du minerai de fer. Votre MJ peut requérir une tâche d'Intellect pour que vous appreniez quelque chose de particulièrement subtil ou secret. Dernière action."], },
 	{ name: "Strategize", ref: ["CCR 83"], cost: 4, pool: "Intellect", label:"Stratégie", effects: ["Disposer d'un plan d'action avant d'affronter un défi améliore les chances de succès, même si ce plan finit par être modifié ou abandonné une fois mis en pratique. Si vous et vos allié·e·s passez au moins dix minutes à passer en revue un plan d'action et que vous tentez de le mettre en œuvre avant d'utiliser une récupération de dix heures, votre MJ vous fournit une information utile sur la situation, soit immédiatement si vous avez omis quelque chose, soit au moment opportun pendant l'exécution du plan. Le plan d'action doit être concret et exécutable pour bénéficier de cet avantage. Dix minutes pour activer."], },
@@ -1893,6 +1893,14 @@ function getLabel(o){
 		return o.name;
 	}
 };
+function getAbilityFromName(abilityName){
+	for (let a = 0; a < abilityList.length; a++) {
+		if (abilityList[a].name == abilityName) {
+			return abilityList[a]
+		}
+	}
+	return null;
+};
 function getPool(p){
 	if(p == "Might"){
 		return "Puissance";
@@ -2627,43 +2635,58 @@ function getSection(ch) {
 							if (tier == 1 || tier == 3 || tier == 5) {  fa += " og-stripe"; }
 							fa += "'>";
 							fa += "<div class='col-12 col-sm-2 col-lg-1 pt-2'>"; // open col
-							fa += createHeader(5, createID("focus-" + focusList[f].name + "-tier-" + tier), ("Tier " + tier), "og-nowrap");
+							fa += createHeader(5, createID("focus-" + focusList[f].name + "-tier-" + tier), ("Rang " + tier), "og-nowrap");
 							fa += "</div>"; // close col
 							fa += "<div class='col pt-3'>"; // open col
 							for (let a = 0; a < focusList[f].abilities[t].length; a++) {
 								let faDef = "";
 								let abilityname = focusList[f].abilities[t][a].name;
+								let abilityLabel = abilityname;
+								let abilityObject = getAbilityFromName(focusList[f].abilities[t][a].name);
+								if(abilityObject != null){
+									abilityLabel = abilityObject.label;
+								}
 								if (abilityname.charAt(abilityname.length - 3) == "-" && abilityname.charAt(abilityname.length - 2) == "v") { abilityname = abilityname.slice(0, -3); }
-								faDef += createHeader(6, createID("focus-" + focusList[f].name + "-" + focusList[f].abilities[t][a].name), (abilityname), "");
+								faDef += createHeader(6, createID("focus-" + focusList[f].name + "-" + focusList[f].abilities[t][a].name), (abilityLabel), "");
 								// tier and focus reminder for tooltips
 								faDef += "<ul class='og-list-tag og-tooltip-only'><li class='og-tag-ultra'>Tier " + tier + " (" + focusList[f].name + ")</li></ul>";
 								// genre restriction
 								if (focusList[f].abilities[t][a].genre == true) { faDef += "<ul class='og-list-tag'><li class='og-tag-danger'><a href='#define-abilities-genre-restricted'>Genre-Restricted</a></li></ul>"; }
 								// prerequisites, requirements, and advanced oxford comma logic
 								if (focusList[f].abilities[t][a].req != undefined) {
-									faDef += "<p class='fst-italic og-tooltip-omit'>Requires ";
+									faDef += "<p class='fst-italic og-tooltip-omit'>Requiert ";
 									if (focusList[f].abilities[t][a].preq != undefined) {
 										for (let p = 0; p < focusList[f].abilities[t][a].preq.length; p++) {
 											abilityname = focusList[f].abilities[t][a].preq[p];
+											abilityLabel = abilityname;
+											abilityObject = getAbilityFromName(abilityname);
+											if(abilityObject != null){
+												abilityLabel = abilityObject.label;
+											}
 											if (abilityname != undefined && abilityname.charAt(abilityname.length - 3) == "-" && abilityname.charAt(abilityname.length - 2) == "v") { abilityname = abilityname.slice(0, -3); }
-											faDef += "<a class='og-ability' href='#" + createID("define-focus-" + focusList[f].name + "-" + focusList[f].abilities[t][a].preq[p]) + "'>" + abilityname + "</a>";
+											faDef += "<a class='og-ability' href='#" + createID("define-focus-" + focusList[f].name + "-" + focusList[f].abilities[t][a].preq[p]) + "'>" + abilityLabel + "</a>";
 											if (p < focusList[f].abilities[t][a].preq.length - 1 && focusList[f].abilities[t][a].preq.length > 1 ) {
-												faDef += " or "; 
+												faDef += " ou ";
 											}
 											else if (p == focusList[f].abilities[t][a].preq.length - 1 && focusList[f].abilities[t][a].req.length > 1) {
-												faDef += ", and either "; 
+												faDef += ", et soit ";
 											}
 											else if (focusList[f].abilities[t][a].preq.length == 1 && focusList[f].abilities[t][a].req.length == 1) {
-												faDef += " and "; 
+												faDef += " et ";
 											}
 										}
 									}
 									for (let r = 0; r < focusList[f].abilities[t][a].req.length; r++) {
 										abilityname = focusList[f].abilities[t][a].req[r];
+										abilityLabel = abilityname;
+										abilityObject = getAbilityFromName(abilityname);
+										if(abilityObject != null){
+											abilityLabel = abilityObject.label;
+										}
 										if (abilityname != undefined && abilityname.charAt(abilityname.length - 3) == "-" && abilityname.charAt(abilityname.length - 2) == "v") { abilityname = abilityname.slice(0, -3); }
-										faDef += "<a class='og-ability' href='#" + createID("define-focus-" + focusList[f].name + "-" + focusList[f].abilities[t][a].req[r]) + "'>" + abilityname + "</a>";
+										faDef += "<a class='og-ability' href='#" + createID("define-focus-" + focusList[f].name + "-" + focusList[f].abilities[t][a].req[r]) + "'>" + abilityLabel + "</a>";
 										if (r == 0 && focusList[f].abilities[t][a].req.length == 2) {
-											faDef += " or "
+											faDef += " ou "
 										}
 										else if (r < (focusList[f].abilities[t][a].req.length - 1) && focusList[f].abilities[t][a].req.length > 2) {
 											if (r == focusList[f].abilities[t][a].req.length - 2) { faDef += ", or "; }
@@ -2779,16 +2802,16 @@ function getSection(ch) {
 							chx += createSidebar(getBody(resource_item.sidebar));
 						}
 						chx += "</div></li>";
-						if (resource_item.name == "Craft Cypher") {
+						if (resource_item.name == "Fabriquer un Cypher") {
 							chx += "</ul>"; // pause list
-							chx += createTable("Cypher Crafting Requirements");
-							chx += createSidebar(getBody(["Some character types have a special ability that allows them to craft cyphers without spending resource points. Of course, these characters can still spend resource points to craft something outside their area of expertise. For example, a Witch can use Brew Potion to make a potion cypher without spending resource points, but the character could spend resource points to make a \"magic arrow\" cypher."]));
+							chx += createTable("Pré-requis pour la Fabrication de Cypher");
+							chx += createSidebar(getBody(["Certains types de personnages possèdent une aptitude spéciale qui leur permet de fabriquer des cyphers sans dépenser de points de ressource. Bien entendu, ces personnages peuvent toujours dépenser des points de ressource pour fabriquer quelque chose en dehors de leur domaine d'expertise. Par exemple, une Sorcière peut utiliser Concocter une Potion pour créer un cypher de potion sans dépenser de points de ressource, mais le personnage peut dépenser des points de ressource pour créer un cypher de \"flèche magique\"."]));
 							chx += "<ul class='og-list-abilities'>"; // continue list
 						}
-						if (resource_item.name == "Research") {
+						if (resource_item.name == "Recherche") {
 							chx += "</ul>"; // pause list
-							chx += createTable("Research");
-							chx += createSidebar(getBody(["Information above level 7 usually can't be researched using resource points; it happens during actual game sessions."]));
+							chx += createTable("Recherche");
+							chx += createSidebar(getBody(["Une information de niveau 7 ou plus ne peut pas être recherchée sans utiliser des points de ressource; cela se déroule dans une session de jeu."]));
 							chx += "<ul class='og-list-abilities'>"; // continue list
 						}
 					}
@@ -2824,7 +2847,7 @@ function getSection(ch) {
 		}
 		chx += createAlert(alert);
 		def = createHeader(3, "genre", "What is Genre?", "og-border-lg");
-		def += createRef(["Editorial Addition"]);
+		def += createRef(["Ajout Editorial"]);
 		def += getBody(["Genre is a word used to describe artistic conventions shared by literature, music, and film. In a tabletop role-playing game, it can best be summed up as a general idea of what the setting does and doesn't include, and generally answers two questions: <em>\"Who are the characters and what do they do?\"</em> and <em>\"What happens in stories like these?\"</em>. ", "This section covers four genres: <a href='#define-genre-real-world'>Real World</a>, <a href='#define-genre-fantasy'>Fantasy</a>, <a href='#define-genre-science-fiction'>Science Fiction</a>, and <a href='#define-genre-superheroes'>Super-héros</a>. Each is divided into subgenres and internal conventions, including:", ["Relevant <a href='#define-skill'>compétences</a>", "<a href='#define-core-character'>Character sentence</a> options, including avalilable <a href='#define-descriptor'>descriptors</a>, <a href='#define-species'>species</a>, <a href='#define-type'>types</a>, and <a href='#define-focus'>foci</a>", "<a href='#define-currency'>Currency</a> used in the setting", "Avaiable <a href='#define-equipment'>equipment</a> in the setting", "The presence of <a href='#define-cypher-manifest'>manifest cyphers</a>", "Approach to <a href='#define-blessure'>wounds</a>, especially establishing <a href='#define-treatment'>treatment</a> time", "Additional <a href='#define-abilities'>abilities</a> or <a href='#define-character-advancement'>character advancement</a> options", "Optional rules that support the genre through gameplay"]]);
 		chx += createDef("genre", def)
 		chx += createEdnote("In actual practice, many games span or mix genres. The GM might borrow from any part of the genres listed here and combine them on a one-time or an ongoing basis&mdash;for example, mixing <a href='#define-genre-hard-science-fiction'>Hard Science Fiction</a> with <a href='#define-genre-horror'>Horror</a>.");
