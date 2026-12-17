@@ -1548,8 +1548,10 @@ function createEdnote(block) {
 	return "<p class='fst-italic mt-2 mb-3 ps-3 pe-2 pt-3 pb-3 og-ed og-tooltip-omit'><strong>Editor's Notes &mdash;</strong> " + block + "</p>";
 };
 function createTable(table, equipment) {
+	console.log("createtable for "+table);
 	for (let t = 0; t < tableList.length; t++)  {
 		if (tableList[t].name == table) {
+			console.log("Found table for "+table);
 			let tc = "";
 			tc += "<div class='table-responsive' id=" + createID("table-" + table) + ">";
 			tc += "<table class='table table-light table-striped table-sm'>";
@@ -1619,19 +1621,19 @@ function createTable(table, equipment) {
 							// detect price
 							let price = "Price Category";
 							if (tableList[t].name.includes("Inexpensive")) {
-								price = "Inexpensive";
+								price = "Peu cher";
 								tag = "og-tag-low";
 							}
 							else if (tableList[t].name.includes("Moderately Priced")) {
-								price = "Moderately Priced";
+								price = "Prix modéré";
 								tag = "og-tag-medium";
 							}
 							else if (tableList[t].name.includes("Very Expensive" && tableList[t].name.includes("Expensive")) == false) {
-								price = "Expensive";
+								price = "Cher";
 								tag = "og-tag-advanced";
 							}
 							else if (tableList[t].name.includes("Very Expensive")) {
-								price = "Very Expensive";
+								price = "Très cher";
 								tag = "og-tag-high";
 							}
 							else if (tableList[t].name.includes("Exorbitant")) {
