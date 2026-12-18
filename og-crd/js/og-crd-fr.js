@@ -2786,7 +2786,7 @@ function getSection(ch) {
 					chx += createEdnote("Des précisions supplémentaires sur la plupart de ces arcs narratifs figurent dans l’édition précédente.. Consultez <a href='https://callmepartario.github.io/og-csrd/#character-arcs'>OG-CSRD, Chapter 12: Experience Points, Character Arcs</a>.");
 					def = createHeader(4, "spending-xp", "Dépenser de l'XP", "");
 					def += createRef(["CCR 286", "CCR 312&mdash;313", "CGMG 19", "CGMG 34"]);
-					def += getBody([["<strong>Relancer le dé:</strong> Dépenser 1 XP pour relancer n'importe quel dé et retenir le meilleur résultat&mdash;par exemple, un <a href='#define-roll'>jet de dé d'action</a>, <a href='#define-recovery'>jet de récupération</a>, <a href='#define-artifacts'>usure d'artifact</a>&mdash;même un jet de dé de quelqu'un d'autre. Vous pouvez dépenser de l'XP supplémentaire pour relancer encore et encore.", "<strong>Intrusion de Joueur:</strong> Dépnser 1 XP pour une intrusion de joueur, pour modifier quelque chose dans la campagne au bénéfice de votre personnage (aucune action n'est nécessaire). Une intrusion de joueur ajoute un changement dans les circonstances ou le contexte plutô tque qu'un changement de votre personnage. Si le ou la MJ refue votre intrusion, vous ne dépensez pas d'XP.", "<strong>Tir Chanceux:</strong> Si vous savez qu'il y a un.e adversaire à proximité mais que vous ne savez pas où il ou elle se trouve&mdash;par exemple, il ou elle est invisible, ou vous êtes plongé dans des ténèbres intégrales. Normalement, vous ne pourriez pas attaquer, mais si vous dépensez 1XP, vous pouvez attaquer avec un désavantage de quatre crans."]]);
+					def += getBody([["<strong>Relancer le dé:</strong> Dépenser 1 XP pour relancer n'importe quel dé et retenir le meilleur résultat&mdash;par exemple, un <a href='#define-roll'>jet de dé d'action</a>, <a href='#define-recovery'>jet de récupération</a>, <a href='#define-artifacts'>usure d'artifact</a>&mdash;même un jet de dé de quelqu'un d'autre. Vous pouvez dépenser de l'XP supplémentaire pour relancer encore et encore.", "<strong>Intrusion de Joueur:</strong> Dépenser 1 XP pour une intrusion de joueur, pour modifier quelque chose dans la campagne au bénéfice de votre personnage (aucune action n'est nécessaire). Une intrusion de joueur ajoute un changement dans les circonstances ou le contexte plutô tque qu'un changement de votre personnage. Si le ou la MJ refue votre intrusion, vous ne dépensez pas d'XP.", "<strong>Tir Chanceux:</strong> Si vous savez qu'il y a un.e adversaire à proximité mais que vous ne savez pas où il ou elle se trouve&mdash;par exemple, il ou elle est invisible, ou vous êtes plongé dans des ténèbres intégrales. Normalement, vous ne pourriez pas attaquer, mais si vous dépensez 1XP, vous pouvez attaquer avec un désavantage de quatre crans."]]);
 					chx += createDef("spending-xp", def);
 					chx += "<div class='accordion'>" // open accordion
 					chx += "<div class='accordion-item'>"; // open item
@@ -2809,7 +2809,7 @@ function getSection(ch) {
 					chx += createSidebar(getBody(["<strong>Réagir à une intrusion de MJ:</strong> Vous ne pouvez pas refuser d'intrusion de MJ, mais vous pouvez utiliser une intrusion de joueur pour en atténuer les effets."]));
 					def = createHeader(4, "splitting-xp", "Règle Optionelle: Séparer l'XP", "");
 					def += createRef(["CCR 312"]);
-					def += getBody([["L'XP gagné à partir des <a href='#define-earning-xp'>intrusions de MJ</a> ne peut être utilisée que pour des <a href='#define-spending-xp'>relane de dé et des intrusions de joueur</a>.", "L'XP venant des <a href='#define-earning-xp'>arcs de personnage et de la fin d'aventures</a> ne peut être utilisée que pour de l'<a href='#define-character-advancement'>avancement de personnage</a>."]]);
+					def += getBody([["L'XP gagné à partir des <a href='#define-earning-xp'>intrusions de MJ</a> ne peut être utilisée que pour des <a href='#define-spending-xp'>relances de dé et des intrusions de joueur</a>.", "L'XP venant des <a href='#define-earning-xp'>arcs de personnage et de la fin d'aventures</a> ne peut être utilisée que pour de l'<a href='#define-character-advancement'>avancement de personnage</a>."]]);
 					chx += createAlert(createDef("splitting-xp", def));
 				}
 				else if (characteristicList[char].dt == "Points de Ressource") {
@@ -3198,7 +3198,7 @@ function getSection(ch) {
 					}
 					// high-tier
 					if (genreList[g].abilitieshigh != undefined) { 
-						alert += createHeader((h + 2), createID("genre-" + gname + "-abilities-high-tier"), ("ptitudes de Rang Supérieur de " + gname ), "");
+						alert += createHeader((h + 2), createID("genre-" + gname + "-abilities-high-tier"), ("Aptitudes de Rang Supérieur de " + gname ), "");
 						if (gname == "Fantasy") { alert += createRef(["CCR 84"]); }
 						else if (gname == "Science Fiction") { alert += createRef(["CCR 116"]);	 }
 						else if (gname == "Superheroes") { alert += createRef(["CCR 84", "CCR 116", "CCR 126"]); }
